@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ShopList.Maiu/ShopList.Maui.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
