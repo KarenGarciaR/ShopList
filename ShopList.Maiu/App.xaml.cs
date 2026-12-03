@@ -1,20 +1,25 @@
-﻿using Microsoft.Extensions.DependencyInjection;
-using ShopList.Maui.Views;
+﻿using ShopList.Maiu.Data;
 
-namespace ShopList.Maui;
-
-public partial class App : Application
+namespace ShopList.Maui
 {
-    public App()
+    public partial class App : Application
     {
-        InitializeComponent();
+        public App()
+        {
+            InitializeComponent();
+            InitializeDb();
+        }
 
-        // Registrar las rutas de las paginas de la aplicacion
-        Routing.RegisterRoute(nameof(EditItemPage), typeof(EditItemPage));
-    }
 
-    private void InitializeComponent()
-    {
-        throw new NotImplementedException();
+        private async void InitializeDb()
+        {
+            await AppSqliteDatabase.InitializeDatabaseAsync();
+        }
+
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+            return new Window(new AppShell());
+        }
     }
 }
+    

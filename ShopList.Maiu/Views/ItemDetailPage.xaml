@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:ShopList.Maui.ViewsModels"
+             xmlns:models="clr-namespace:ShopList.Maui.Models"
+             x:Class="ShopList.Maiu.Views.ItemDetailPage"
+             Title="Informacion del artículo">
+
+    <Grid
+        Padding="16,0">
+
+        <VerticalStackLayout>
+            <Label
+                Text="Id"/>
+            <Label
+                Text="1"/>
+            <Label
+                Text="Nombre"/>
+            <Label
+                Text="Manzanas"/>
+            <Label
+                Text="Cantidad"/>
+            <Label
+                Text="4"/>
+        </VerticalStackLayout>
+        <CheckBox />
+        <Label
+            Text="Comprado"/>
+
+    </Grid>
+    
+    
+    
+</ContentPage>

@@ -1,17 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmls:viewmodels="clr-namespace:ShopList.Maui.ViewModels"
+             xmlns:viewmodels="clr-namespace:ShopList.Maiu.ViewModels"
              xmlns:models="clr-namespace:ShopList.Maui.Models"
              x:Class="ShopList.Maui.Views.EditItemPage"
              Title="Detalles del articulo">
 
 
     <ContentPage.BindingContext>
-        <viewmodels.EditItemViewModel/>
+        <viewmodels:EditItemViewModel/>
     </ContentPage.BindingContext>
-
- 
 
     <Grid
     Padding="16">
@@ -48,3 +46,4 @@
 
         </VerticalStackLayout>
     </Grid>
+</ContentPage>
